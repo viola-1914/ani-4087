@@ -1,0 +1,8 @@
+Le moment d'arrêt :
+L'observateur aurait dû arrêter l'essai à 150 s, au premier signe noté : le silence de la personne. La règle est de s'arrêter au premier signe, sans attendre qu'il se confirme ni demander si ça va. Ici, l'essai a continué jusqu'à 300 s : 150 secondes de trop, dont un nouveau segment de rotation (de 170 à 230 s) qui a amené la pâleur à 190 s. Continuer après le premier signe n'est jamais une réussite, même si la personne dit ensuite que ça va.
+
+La cause probable :
+Le premier signe apparaît à 150 s, pendant un déplacement à vitesse constante, dont le risque est faible. Ce mouvement n'en est pas la cause : le malaise s'accumule et se voit avec du retard. Juste avant, la personne a subi 15 s d'accélération (de 60 à 75 s, risque fort) puis 35 s de rotation à la manette (de 75 à 110 s, risque très fort), soit 50 secondes de conflit entre ce que voient les yeux et ce que ressent l'oreille interne. Le silence arrive 40 secondes après la fin de cette rotation : c'est ce conflit accumulé qui se manifeste pendant le segment calme qui suit.
+
+Les trois questions :
+Après l'essai, et non pendant, on pose trois questions : « Comment vous sentez-vous maintenant ? », « Sur une échelle de 0 à 10, quel était votre malaise au plus fort ? » et « À quel moment précis avez-vous commencé à vous sentir mal ? ». La troisième est la seule qui donne une réponse exploitable : elle situe le début du malaise dans l'essai, donc permet de le relier au mouvement qui l'a causé (ici l'accélération et la rotation, avant le premier signe) et de corriger ce mouvement. Les deux premières disent seulement que ça allait mal, pas quoi changer.
