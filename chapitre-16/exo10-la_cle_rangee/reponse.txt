@@ -1,0 +1,7 @@
+Date de création : 29 décembre 2026, avec keytool du JDK 21 (-genkeypair, algorithme RSA 2048 bits, certificat SHA384withRSA, alias ma-cle). Elle est valide du 29 décembre 2026 au 16 mai 2054.
+
+Empreinte : SHA-256 8A:C6:94:56:81:78:B0:8B:8A:C6:47:F3:66:A8:52:FA:E1:2D:15:74:D4:8C:45:EB:DB:B0:9E:69:4B:6B:D6:4C (lue avec keytool -list -v).
+
+Les trois copies : 1) sur ma machine de travail, dans C:\Users\HP\cles\ma-cle.jks ; 2) sur la même machine, dans un autre dossier, C:\Users\HP\Documents\sauvegarde-cle\ma-cle.jks ; 3) hors de ma machine, dans mon Google Drive, dossier cles (Mon Drive > cles > ma-cle.jks), sans aucun partage. Ce sont trois endroits différents, dont un hors de ma machine : si mon ordinateur est volé ou que son disque meurt, la clé existe encore dans Google Drive. Je sais que les deux premières copies partiraient ensemble si le disque tombait en panne, et que seule la copie dans Google Drive les protège contre cette panne. Aucune copie n'est dans un dépôt de code, parce qu'une clé poussée une fois reste dans l'historique même après suppression.
+
+Le mot de passe : il est écrit à la main dans un carnet papier que je garde chez moi, à un endroit différent de toutes les copies de la clé, pour que celui qui trouve une copie de la clé ne trouve pas le mot de passe avec. Il n'est écrit dans aucun fichier, ni sur l'ordinateur ni dans Google Drive, et nulle part dans ce rendu.
